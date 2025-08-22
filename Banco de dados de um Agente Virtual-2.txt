@@ -1,0 +1,32 @@
+O que é um agente virtual
+Um agente virtual (também chamado de assistente virtual, chatbot, ou IA conversacional) é um sistema de software que interage com humanos, geralmente por texto ou voz, para executar tarefas, responder perguntas ou prestar suporte.
+
+Para funcionar, ele depende de bancos de dados para armazenar e acessar diferentes tipos de informações.
+
+*Tipos de bancos de dados usados por agentes virtuais*
+
+Banco de Dados de Conhecimento (Base de Conhecimento)
+
+Função: Armazena as respostas, regras, FAQs e informações que o agente usa para responder perguntas.
+
+Exemplo: Um bot de atendimento ao cliente acessa uma base de conhecimento com perguntas e respostas sobre produtos.
+
+2. Banco de Dados de Usuário
+
+Função: Guarda informações sobre os usuários que interagem com o agente virtual.
+
+Conteúdo: Nome, histórico de conversas, preferências, localização, etc.
+
+Importância: Permite personalização e continuidade no atendimento.
+
+3. Banco de Dados de Sessão / Conversação
+
+Função: Armazena o contexto atual da conversa para manter a lógica durante o diálogo.
+
+Exemplo: Se o usuário pede “mude meu endereço”, o sistema sabe que ele está falando do endereço cadastrado, com base na sessão atual.
+
+4. Banco de Dados de Logs
+
+Função: Registra todas as interações, erros, e eventos importantes.
+
+Uso: Para análise posterior, métricas, melhorias de desempenho ou auditoria.
