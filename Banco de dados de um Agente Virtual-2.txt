@@ -30,3 +30,33 @@ Exemplo: Se o usuário pede “mude meu endereço”, o sistema sabe que ele est
 Função: Registra todas as interações, erros, e eventos importantes.
 
 Uso: Para análise posterior, métricas, melhorias de desempenho ou auditoria.
+
+*Exemplos de tecnologias usadas*
+
+Bancos de dados relacionais (SQL)
+
+Exemplos: MySQL, PostgreSQL, SQL Server.
+
+Usados para: Dados estruturados (usuários, sessões, logs organizados, etc.).
+
+Bancos de dados NoSQL
+
+Exemplos: MongoDB, Firebase, DynamoDB.
+
+Usados para:
+
+Dados semi-estruturados (documentos, perfis de usuário).
+
+Maior flexibilidade para diferentes formatos de dados.
+
+Sistemas de Busca / Indexação
+
+Exemplos: Elasticsearch, Solr.
+
+Usados para: Consultas rápidas em grandes volumes de texto (útil para respostas em linguagem natural).
+
+Plataformas específicas para agentes virtuais
+
+Dialogflow (Google), Watson Assistant (IBM), Rasa (open source):
+
+Esses já incluem mecanismos integrados de armazenamento de intenções, entidades, histórico, e respostas.
