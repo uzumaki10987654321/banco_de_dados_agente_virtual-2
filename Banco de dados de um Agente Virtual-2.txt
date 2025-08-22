@@ -60,3 +60,13 @@ Plataformas específicas para agentes virtuais
 Dialogflow (Google), Watson Assistant (IBM), Rasa (open source):
 
 Esses já incluem mecanismos integrados de armazenamento de intenções, entidades, histórico, e respostas.
+
+*Integração de um agente virtual em outros sitemas*
+
+Um agente virtual também pode consultar bancos de dados externos, como:
+
+Sistemas ERP (para consultar pedidos).
+
+Sistemas CRM (para ver histórico do cliente).
+
+APIs de terceiros (para buscar clima, rastreamento de encomendas, etc.).
