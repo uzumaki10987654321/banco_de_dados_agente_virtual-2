@@ -61,12 +61,13 @@ Dialogflow (Google), Watson Assistant (IBM), Rasa (open source):
 
 Esses já incluem mecanismos integrados de armazenamento de intenções, entidades, histórico, e respostas.
 
-*Integração de um agente virtual em outros sitemas*
+Em resumo:
+Tipo de Informação	Banco de Dados Típico
 
-Um agente virtual também pode consultar bancos de dados externos, como:
+Conhecimento / Respostas  ///	SQL, NoSQL, Arquivos JSON
 
-Sistemas ERP (para consultar pedidos).
+Usuários e Perfil        ///	SQL ou NoSQL
 
-Sistemas CRM (para ver histórico do cliente).
+Sessão / Contexto       ///	Redis (cache), SQL, NoSQL
 
-APIs de terceiros (para buscar clima, rastreamento de encomendas, etc.).
+Logs e Métricas        ///	SQL, NoSQL, Elasticsearch
